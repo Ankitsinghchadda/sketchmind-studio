@@ -1,0 +1,31 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Runtime data, local binaries & databases
+data/
+tools/
+*.db
+*.sqlite*
+
+# Dependencies & build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Keys, logs & OS metadata
+*.key
+*.pem
+*.log
+.DS_Store
